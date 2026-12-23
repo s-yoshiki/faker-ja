@@ -1,3 +1,4 @@
+import { describe, expect, jest, test } from '@jest/globals';
 import AddressFactory from "../lib/fakerJa/Address/AddressFactory"
 import AddressCore from "../lib/fakerJa/Address/AddressCore"
 import BuildingCore from "../lib/fakerJa/Building/BuildingCore"
