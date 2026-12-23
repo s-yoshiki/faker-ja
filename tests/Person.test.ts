@@ -1,3 +1,4 @@
+import { describe, expect, jest, test } from '@jest/globals';
 import PersonFactory from "../lib/fakerJa/Person/PersonFactory"
 import PersonCore from "../lib/fakerJa/Person/PersonCore"
 import lastName from "../lib/data/lastName.json";

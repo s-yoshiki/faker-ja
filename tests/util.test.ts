@@ -1,3 +1,4 @@
+import { expect, test } from '@jest/globals';
 import h2k from "../lib/util/hiragana2katakana"
 import h2r from "../lib/util/hiragana2roman"
 import { getPrefById, getPrefKanaById } from "../lib/util/pref"
